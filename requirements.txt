@@ -6,7 +6,7 @@ matplotlib==3.8.0
 numpy
 omegaconf==2.3.0
 pandas
-#pytorch_lightning
+pytorch_lightning==2.0.0
 scipy
 tqdm
 opencv-python
